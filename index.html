@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Политика конфиденциальности — KUBOX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62.5..75,700..900&family=Space+Grotesk:wght@400;500;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent: #12A79A;
+    --bg: #F7F6F2;
+    --text: #14161A;
+    --text-soft: #4A4E55;
+    --border: #DEDCD4;
+    --surface: #FFFFFF;
+  }
+  :root[data-theme="dark"] {
+    --accent: #0FB8A6;
+    --bg: #14161A;
+    --text: #F7F6F2;
+    --text-soft: #B7BAC0;
+    --border: #2A2D33;
+    --surface: #1B1E23;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: #0FB8A6;
+      --bg: #14161A;
+      --text: #F7F6F2;
+      --text-soft: #B7BAC0;
+      --border: #2A2D33;
+      --surface: #1B1E23;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Space Grotesk', 'PT Sans', sans-serif;
+    line-height: 1.75;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  h1 {
+    font-family: 'Archivo', 'PT Sans', sans-serif;
+    font-weight: 900;
+    font-stretch: 65%;
+    letter-spacing: 0.01em;
+    font-size: 2rem;
+    line-height: 1.25;
+    margin: 0 0 8px;
+    color: var(--text);
+  }
+
+  .updated {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+    margin: 0 0 36px;
+  }
+
+  h2 {
+    font-family: 'Archivo', 'PT Sans', sans-serif;
+    font-weight: 800;
+    font-stretch: 65%;
+    font-size: 1.15rem;
+    letter-spacing: 0.01em;
+    color: var(--accent);
+    margin-top: 44px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  p {
+    margin: 0 0 16px;
+  }
+
+  ul {
+    margin: 0 0 16px;
+    padding-left: 22px;
+  }
+
+  li {
+    margin-bottom: 10px;
+  }
+
+  a {
+    color: var(--accent);
+  }
+
+  strong {
+    font-weight: 700;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    line-height: 1;
+    padding: 0;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .theme-toggle:hover {
+    border-color: var(--accent);
+  }
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" title="Переключить тему">🌓</button>
+
+<div class="container">
+
+<h1>Политика конфиденциальности приложения KUBOX</h1>
+<p class="updated">Дата последнего обновления: [впишите дату публикации]</p>
+
+<p>KUBOX («мы») — платформа, объединяющая клиентов нескольких пунктов
+выдачи заказов (ПВЗ/карго-сервисов), предоставляющая единый интерфейс
+для отслеживания статуса посылок вне зависимости от того, каким
+партнёром платформы вы пользуетесь. Настоящая политика описывает,
+какие данные мы собираем, как их используем и как вы можете ими
+управлять.</p>
+
+<h2>1. Какие данные мы собираем</h2>
+
+<p><strong>Номер телефона.</strong> Используется как основной идентификатор
+вашего аккаунта KUBOX и для входа в приложение через одноразовый код
+(SMS). Это единый идентификатор для всей платформы — не привязан к
+какому-то одному партнёру.</p>
+
+<p><strong>Имя.</strong> Указывается вами в приложении для персонального
+обращения к вам в интерфейсе.</p>
+
+<p><strong>Данные о посылках.</strong> Трек-номер, статус, вес, стоимость
+доставки, дата поступления посылок, а также то, какому партнёру (ПВЗ)
+платформы принадлежит каждая посылка — эти данные предоставляются нам
+конкретным партнёром, услугами которого вы пользуетесь.</p>
+
+<p><strong>Настройка темы оформления.</strong> Хранится локально на вашем
+устройстве, не передаётся на сервер.</p>
+
+<p>Мы не запрашиваем доступ к камере, геолокации, контактам, галерее
+или другим данным устройства сверх перечисленного выше.</p>
+
+<h2>2. Как мы используем эти данные</h2>
+
+<ul>
+  <li>Для входа в приложение и подтверждения личности (SMS-код)</li>
+  <li>Для отображения статуса и деталей ваших посылок вне зависимости
+  от того, у какого партнёра платформы они находятся</li>
+  <li>Для отображения списка партнёров платформы и данных, необходимых
+  для оформления заказа через них</li>
+</ul>
+
+<p>Мы не используем ваши данные для рекламы, профилирования или
+продажи третьим лицам.</p>
+
+<h2>3. Как устроена платформа — важно для понимания этой политики</h2>
+
+<p>KUBOX объединяет НЕСКОЛЬКИХ независимых партнёров (ПВЗ/карго-сервисов)
+в одном приложении. Каждый партнёр отвечает за обработку и хранение
+данных о своих собственных посылках; KUBOX как платформа предоставляет
+единый интерфейс поверх этих данных и хранит только идентификационные
+данные вашего аккаунта (телефон, имя), необходимые для входа и
+объединения информации из разных источников в одном месте.</p>
+
+<h2>4. Сторонние сервисы</h2>
+
+<p>Для работы приложения мы используем следующих технических партнёров,
+которым передаётся минимально необходимый объём данных:</p>
+
+<ul>
+  <li><strong>SMS-провайдер</strong> — для отправки одноразовых кодов
+  подтверждения на ваш номер телефона.</li>
+  <li><strong>Telegram</strong> — приложение работает внутри Telegram как
+  Mini App; обработка данных внутри самой платформы Telegram
+  регулируется отдельной политикой Telegram.</li>
+</ul>
+
+<p>Мы не передаём ваши данные никаким другим третьим лицам без вашего
+согласия, за исключением случаев, предусмотренных законодательством.</p>
+
+<h2>5. Хранение и защита данных</h2>
+
+<p>Данные о вашем аккаунте (телефон, имя) хранятся централизованно на
+уровне платформы. Данные о посылках каждого партнёра хранятся в
+изолированной базе данных этого партнёра — доступ к данным защищён
+технически (шифрование соединений, контроль доступа по ролям) и
+ограничен сотрудниками, которым он необходим для выполнения своих
+обязанностей.</p>
+
+<h2>6. Ваши права</h2>
+
+<p>Вы можете в любой момент:</p>
+<ul>
+  <li>Посмотреть все данные о ваших посылках у всех партнёров платформы
+  — прямо в приложении</li>
+  <li>Изменить своё имя — в разделе «Профиль»</li>
+</ul>
+
+<p>По любым вопросам о ваших данных вы можете связаться с нами по
+контактам, указанным в разделе 8.</p>
+
+<h2>7. Дети</h2>
+
+<p>Приложение не предназначено и не нацелено на детей. Мы не запрашиваем
+возраст пользователей при регистрации и не имеем технической
+возможности его проверить. Если вам стало известно, что аккаунт был
+создан лицом младше 16 лет без согласия родителей или законных
+представителей, пожалуйста, свяжитесь с нами (раздел 8) — мы удалим
+соответствующие данные.</p>
+
+<h2>8. Контакты</h2>
+
+<p>По вопросам, связанным с обработкой персональных данных, обращайтесь:
+[впишите контактный email]</p>
+
+<h2>9. Изменения в политике</h2>
+
+<p>Мы можем время от времени обновлять эту политику. О существенных
+изменениях мы уведомим вас через приложение.</p>
+
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  var stored = null;
+  try { stored = localStorage.getItem('kubox-theme'); } catch (e) {}
+
+  if (stored === 'light' || stored === 'dark') {
+    root.setAttribute('data-theme', stored);
+  }
+
+  toggle.addEventListener('click', function () {
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var isDark = current ? current === 'dark' : prefersDark;
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('kubox-theme', next); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>
